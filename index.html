@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Магнат — завантажити гру</title>
+<meta name="description" content="Економічна гра для Android українською: від лотка з пиріжками до компанії на мільярд.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Golos;font-weight:500;src:url(img/Golos-500.ttf);font-display:swap}
+@font-face{font-family:Golos;font-weight:700;src:url(img/Golos-700.ttf);font-display:swap}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#1b2430;font:500 17px/1.55 Golos,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1120px;margin:auto;padding-inline:20px}
+header{background:#1f5edb;color:#fff}
+header .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center;padding-block:48px}
+h1{font-size:clamp(44px,7vw,68px);line-height:1;margin:0 0 14px;display:flex;align-items:center;gap:16px}
+h1 img{width:1.1em;border-radius:22%}
+h2{font-size:30px;line-height:1.15;margin:0 0 18px}
+header p{margin:0 0 24px;font-size:19px;max-width:32em}
+header>.in>img{width:100%;height:auto;border-radius:18px;display:block}
+button,.save{font:700 20px/1.2 Golos,system-ui,sans-serif;background:#f6dc98;color:#1b2430;border:0;border-radius:32px;padding:18px 30px;min-height:60px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.save:hover{background:#ffe9b0}
+:focus-visible{outline:3px solid #1b2430;outline-offset:3px}
+button[disabled]{opacity:.75;cursor:default}
+[hidden]{display:none!important}
+.bar{height:12px;border-radius:6px;background:#174bb3;margin-top:20px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#f6dc98}
+header #say{margin:12px 0 0;font-size:16px}
+header #say:empty{display:none}
+header .facts{font-size:16px;margin:16px 0 0}
+section{padding-block:52px}
+.how{background:#f6dc98}
+ol{margin:0;padding-left:1.3em;max-width:44em}li{margin-bottom:10px}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+figure{margin:0}figure img{width:100%;height:auto;aspect-ratio:2.1;object-fit:cover;border-radius:14px;display:block}
+figcaption{margin-top:8px}
+.new{background:#1b2430;color:#fff}.new ul{margin:0;padding-left:1.2em;max-width:44em}
+details{margin-top:20px}summary{cursor:pointer;padding-block:10px}code{overflow-wrap:anywhere;font-size:14px}
+@media(max-width:760px){header .in{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:32px}.pics{grid-template-columns:minmax(0,1fr)}section{padding-block:36px}button,.save{width:100%;text-align:center}}
+</style></head><body>
+<header><div class="in"><div>
+<h1><img src="img/icon.png" alt="">Магнат</h1>
+<p>Від лотка з пиріжками до компанії на мільярд. Економічна гра українською, з відкритим містом і без інтернету.</p>
+<button id="go">Завантажити APK</button>
+<a class="save" id="save" hidden>Зберегти magnat.apk</a>
+<div class="bar" id="bar" role="progressbar" aria-label="Завантаження" aria-valuemin="0" aria-valuemax="100" hidden><i id="fill"></i></div>
+<p id="say"></p>
+<p class="facts">Версія 1.3.1, 165 МБ. Android 7.0 або новіший.</p>
+</div><img src="img/hero.jpg" width="930" height="480" alt="Поїзд біля перону вокзалу в грі"></div></header>
+<section class="how"><div class="in"><h2>Як поставити гру</h2><ol>
+<li>Відкрий цю сторінку в Chrome на телефоні й натисни «Завантажити APK». Не закривай її, доки смужка не дійде до кінця. Краще через Wi-Fi.</li>
+<li>Відкрий <b>magnat.apk</b> зі сповіщення або з папки «Завантаження».</li>
+<li>Якщо Android запитає, дозволь установлення з цього джерела. Play Protect може попередити про невідомого розробника: гра не з Google Play.</li>
+<li>Є старіша версія? Став поверх, гру не видаляй, щоб зберегти партії.</li></ol></div></section>
+<section><div class="in"><h2>Що там усередині</h2><div class="pics">
+<figure><img src="img/mist.jpg" alt="Старий міст із машинами й перехожими"><figcaption>Одне відкрите місто: чотири райони, дві річки, мости й залізниця.</figcaption></figure>
+<figure><img src="img/karta.jpg" alt="Карта міста в телефоні героя"><figcaption>Трамвай, автобус і таксі від району до району.</figcaption></figure>
+<figure><img src="img/vizok.jpg" alt="Герой тягне візок із ящиками"><figcaption>Товар возиш сам: у руках, візком, велосипедом чи авто.</figcaption></figure>
+<figure><img src="img/park.jpg" alt="Парк із фонтаном біля річки"><figcaption>Міські проєкти, які назавжди змінюють карту.</figcaption></figure>
+</div></div></section>
+<section class="new"><div class="in"><h2>Нове у 1.3.1</h2><ul>
+<li>Уся гра в одному файлі, окремий кеш більше не потрібен.</li>
+<li>Візок, велосипед і авто вантажаться ящиками, і вантаж видно.</li>
+<li>Товар для своїх точок можна взяти на складі завжди.</li>
+<li>З ящиком у руках пускають у трамвай, автобус і таксі.</li></ul>
+<details><summary>Контрольна сума файлу (SHA-256)</summary><code>63d861ca0740d35e5c0735391634ea012cd14ce45b38aec0db5a94fbe310f54f</code></details></div></section>
+<script>
+{
+const DIR='apk/1.3.1/',NAME='magnat.apk',PARTS=[["part0.bin", 42000000, "87c47db2bd887d5a1faf5097dc0980c51f7bc9721910d0626d67a467340ea9a6"], ["part1.bin", 42000000, "2925c6429874621b2dbb08469703337ffabae3e9c80a6884c6a6526a96e2d2aa"], ["part2.bin", 42000000, "1c2419f94ea7fa654ccc183c3021bdbaed0f5262e0ea402b849be33d912d1a31"], ["part3.bin", 39467243, "07168a72fe1db3b948e8ca2695182c7adf7937c9c614165ece5d1c6a82938cf1"]];
+const $=i=>document.getElementById(i),total=PARTS.reduce((s,p)=>s+p[1],0),done=[];
+const mb=n=>Math.round(n/1e6),say=t=>{$('say').textContent=t};
+const show=n=>{const k=Math.min(100,n/total*100);$('fill').style.width=k+'%';$('bar').setAttribute('aria-valuenow',Math.round(k));say(`Завантажено ${mb(n)} із ${mb(total)} МБ`)};
+async function part(i,base){
+  const [f,size,sum]=PARTS[i],r=await fetch(DIR+f);
+  if(!r.ok)throw Error('HTTP '+r.status);
+  const buf=new Uint8Array(size),rd=r.body.getReader();let n=0;
+  for(;;){
+    const {done:end,value}=await rd.read();
+    if(end)break;
+    if(n+value.length>size)throw Error('size');
+    buf.set(value,n);n+=value.length;show(base+n);
+  }
+  if(n!==size)throw Error('size');
+  const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',buf))].map(x=>x.toString(16).padStart(2,'0')).join('');
+  if(h!==sum)throw Error('sum');
+  return new Blob([buf]);
+}
+$('go').onclick=async()=>{
+  $('go').disabled=true;$('go').textContent='Завантажую…';$('bar').hidden=false;
+  try{
+    let base=0;
+    for(let i=0;i<PARTS.length;i++){if(!done[i])done[i]=await part(i,base);base+=PARTS[i][1];show(base)}
+    const a=$('save');
+    a.href=URL.createObjectURL(new Blob(done,{type:'application/vnd.android.package-archive'}));a.download=NAME;
+    $('go').hidden=true;a.hidden=false;a.click();
+    say('Готово, файл перевірено. Якщо збереження не почалося, натисни «Зберегти magnat.apk».');
+  }catch(e){
+    console.error(e);$('go').disabled=false;$('go').textContent='Продовжити завантаження';
+    say('Завантаження перервалося. Натисни ще раз: готові частини збережено, доки сторінка відкрита.');
+  }
+};
+}
+</script></body></html>
